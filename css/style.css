@@ -1,0 +1,37 @@
+body{
+  background-color:pink;
+}
+nav{
+  flex-direction:flex-start;
+  background-color:green;
+  border:2px solid green;
+  border-radius:15px;
+}
+a{
+  display:inline-block;
+  justify-content:space-between;
+  text-decoration:none;
+  font-size:1.3rem;
+  color:gold;
+  transition:0.3s ease;
+}
+a li{
+  list-style:none;
+  justify-content:space-between;
+  margin:16px;
+}
+a:hover{
+  background-color:black;
+  border:1px dashed black;
+  border-radius:20px;
+  text-transform:scale(1.1);
+}
+.book{
+    color:aqua;
+    background-color:blue;
+    border: 1px solid green;
+    border-radius:20px;
+}
+.book::after{
+    content:"dg";
+}
