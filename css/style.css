@@ -1,5 +1,6 @@
 body{
   background-color:pink;
+  margin:10px;
 }
 nav{
   flex-direction:flex-start;
@@ -7,7 +8,7 @@ nav{
   border:2px solid green;
   border-radius:15px;
 }
-a{
+.nav-links a{
   display:inline-block;
   justify-content:space-between;
   text-decoration:none;
@@ -15,12 +16,12 @@ a{
   color:gold;
   transition:0.3s ease;
 }
-a li{
+.nav-links a li{
   list-style:none;
   justify-content:space-between;
   margin:16px;
 }
-a:hover{
+.nav-links a:hover{
   background-color:black;
   border:1px dashed black;
   border-radius:20px;
@@ -34,4 +35,93 @@ a:hover{
 }
 .book::after{
     content:"dg";
+}
+.vid-wrapper{
+  display:flex;
+  gap:20px;
+}
+.vid1 video{
+  border-radius: 24px;
+}
+img{
+  border-radius: 24px;
+}
+figcaption{
+  border:2px solid green;
+  padding:30px;
+  margin-top:10px;
+  font-size: 1rem;
+  margin-top: 30px;
+  line-height: normal;
+  letter-spacing: normal;
+  border-radius: 24px;
+  margin-bottom: 30px;
+}
+.center{
+  display: block;
+  text-align: center;
+  border:2px solid green;
+  padding:30px;
+  margin-top:10px;
+  font-size: 1.1rem;
+  border-radius: 24px;
+  justify-content: center;
+  width:800px;
+  margin-left: auto;
+  margin-right:auto ;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.h{
+  text-align: center;
+  border-bottom: 2px solid antiquewhite;
+}
+strong{
+  color:green;
+}
+.btn-wrap{
+  display:flex;
+  justify-content: center;
+  gap:20px;
+}
+.btn-wrap button{
+  padding:12px;
+  margin: 20px;
+  background-color:black;
+  color:white;
+  font-size: larger;
+  cursor: pointer;
+  box-shadow: 2px 3px 20px black;
+  border: none;
+  border-radius: 14px;
+}
+.btn-wrap button:hover{
+  background-color: green;
+  color: whitesmoke;
+  text-shadow: 2px 2px 4px black;
+}
+.vid2-wrap{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.vid2-wrap video{
+  border-radius: 24px;
+  margin: 30px;
+}
+.kwita-izina-box{
+  display:flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-content: center;
+}
+.privilage{
+  padding:30px;
+  margin:10px;
+  font-weight: 500;
+  font-size: 1.4rem;
+  text-align: center;
+}
+.H{
+  text-align: center;
 }
